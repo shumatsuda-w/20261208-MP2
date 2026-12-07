@@ -1,0 +1,50 @@
+{
+  "mizu5cm": [
+    "mizu5cm/0_kan_sink.mp3",
+    "mizu5cm/1_jaguchi.mp3",
+    "mizu5cm/2_bottle.mp3",
+    "mizu5cm/3_sink.mp3"
+  ],
+  "mizu30cm": [
+    "mizu30cm/0_kan_sink.mp3",
+    "mizu30cm/1_jaguchi_40cm.mp3",
+    "mizu30cm/2_bottle.mp3",
+    "mizu30cm/3_sink.mp3"
+  ],
+  "mizu2m": [
+    "mizu2m/0_kan_sink.mp3",
+    "mizu2m/1_jaguchi.mp3",
+    "mizu2m/2_bottle.mp3",
+    "mizu2m/3_sink.mp3"
+  ],
+  "mizuooi": [
+    "mizuooi/0_jaguchi_towel.mp3",
+    "mizuooi/1_bottle_nuno.mp3",
+    "mizuooi/2_sink_te.mp3"
+  ],
+  "mizubasho": [
+    "mizubasho/0_kan_sink_hikidashi.mp3",
+    "mizubasho/1_kan_sink_furo.mp3",
+    "mizubasho/2_jaguchi_jikaoki.mp3",
+    "mizubasho/3_jaguchi_ushiro.mp3",
+    "mizubasho/4_bottle_pc.mp3"
+  ],
+  "mushin": [
+    "mushin/0.mp3",
+    "mushin/1.mp3",
+    "mushin/2.mp3",
+    "mushin/3.mp3"
+  ],
+  "kan": [
+    "kan/0.mp3"
+  ],
+  "kankisen": [
+    "kankisen/0.mp3"
+  ],
+  "poribukuro": [
+    "poribukuro/0.mp3"
+  ],
+  "doraiya": [
+    "doraiya/0.mp3"
+  ]
+}
